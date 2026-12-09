@@ -1,8 +1,10 @@
 import { Component, signal } from "@angular/core";
 import { RouterOutlet } from "@angular/router";
 
+import { AppModule } from "./app-module";
+
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, AppModule],
   selector: "tb-root",
   styleUrl: "./app.less",
   templateUrl: "./app.html",
