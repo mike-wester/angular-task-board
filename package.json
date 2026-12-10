@@ -23,6 +23,7 @@
         "@angular/platform-server": "^22.3.0",
         "@angular/router": "^22.3.0",
         "@angular/ssr": "^22.3.0",
+        "@dataconnect/generated": "link:src/dataconnect-generated",
         "@fortawesome/angular-fontawesome": "^5.1.0",
         "@fortawesome/fontawesome-free": "^7.3.1",
         "@fortawesome/free-brands-svg-icons": "^7.3.1",
@@ -30,6 +31,7 @@
         "@types/jasmine": "^7.0.0",
         "eslint-plugin-prettier": "^5.5.7",
         "express": "^5.1.0",
+        "firebase": "^13.5.0",
         "rxjs": "~7.8.0",
         "tslib": "^2.3.0"
     },
