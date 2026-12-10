@@ -1,7 +1,8 @@
 export interface User {
     id: string;
-    name: string;
-    email: string;
-    password: string;
-    permissionLevel: number;
+    username: string;
+    email?: string;
+    password?: string;
+    permissionLevel?: number;
+    creationDate: Date;
 }
