@@ -9,3 +9,5 @@ import { TaskService } from './task-service/task-service';
     providers: [TaskService]
 })
 export class ServicesModule {}
+export { TaskService };
+
