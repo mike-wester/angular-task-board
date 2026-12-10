@@ -8,7 +8,7 @@
     "source": "dataconnect"
   },
   "hosting": {
-    "public": "src/app",
+    "public": "dist/angular-task-board/browser",
     "ignore": [
       "firebase.json",
       "**/.*",
