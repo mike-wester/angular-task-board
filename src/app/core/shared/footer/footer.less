@@ -1,0 +1,72 @@
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px 16px;
+    padding: 16px;
+    margin: 0px 10px 10px 40px;
+    box-shadow: 0px 5px 25px var(--header-shadow-color);
+    background-color: var(--header-background-color);
+}
+
+p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.copyright {
+    flex: 1 1 200px;
+    text-align: left;
+
+    p {
+        margin: 0;
+        color: #000;
+    }
+}
+
+.social {
+    flex: 1 1 300px;
+    text-align: right;
+
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 0 0.25rem;
+        margin: 0;
+        padding: 0;
+    }
+
+    li {
+        display: inline-block;
+        font-size: 1.25em;
+        list-style: none;
+    }
+
+    a {
+        display: block;
+        color: var(--secondary-color);
+        padding: 10px;
+
+        &:hover {
+            color: red;
+        }
+    }
+
+    .codewars-img {
+        width: 17.16px;
+        height: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .social {
+        text-align: left;
+
+        ul {
+            justify-content: flex-start;
+        }
+    }
+}
