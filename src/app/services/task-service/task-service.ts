@@ -8,6 +8,7 @@ export class TaskService {
 
     public async getAllTasks(): Promise<TaskInfo[]> {
         const data = await fetch(this.url);
+        console.log('data', data);
         return (await data.json()) ?? [];
     }
 

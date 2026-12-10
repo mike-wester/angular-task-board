@@ -1,11 +1,11 @@
 import { ChangeDetectorRef, Component, inject } from "@angular/core";
 
-import { ComponentsModule } from '../components-module';
+import { Task } from '../../components/task/task';
 import { TaskService } from '../../services/services-module';
 import { TaskInfo } from '../../interfaces/interface-types';
 
 @Component({
-  imports: [ComponentsModule],
+  imports: [Task],
   selector: "tb-task-board",
   styleUrl: "./task-board.less",
   templateUrl: "./task-board.html",

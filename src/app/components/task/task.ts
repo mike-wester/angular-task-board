@@ -12,4 +12,4 @@ export class Task {
     
     public task = input.required<TaskInfo>();
 
-  }
+}
