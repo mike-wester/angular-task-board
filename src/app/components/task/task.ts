@@ -1,4 +1,6 @@
-import { Component } from "@angular/core";
+import { Component, input } from "@angular/core";
+
+import { TaskInfo } from '../../interfaces/interface-types';
 
 @Component({
   imports: [],
@@ -6,4 +8,8 @@ import { Component } from "@angular/core";
   styleUrl: "./task.less",
   templateUrl: "./task.html",
 })
-export class Task {}
+export class Task {    
+    
+    public task = input.required<TaskInfo>();
+
+}

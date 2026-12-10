@@ -1,0 +1,50 @@
+
+{
+    "tasks": [
+        {
+            "taskId": 0,
+            "title": "Complete Task Board Application - Initilization",
+            "description": "Complete the total efforts to fully refine and implement the new Angular Task Board based off of the v22 Homes tutorial",
+            "status": "In Progress",
+            "userId": "f4d5e9f7-2ace-4055-8190-4c9b31806513",
+            "groupId": "f8e9775c-1ef1-4817-84bc-78761d8a77a4",
+            "sprintId": "61476896-2083-41a3-9645-35c51ff3d03d"
+        },
+        {
+            "taskId": 1,
+            "title": "Complete Task Board Application - Infastructure",
+            "description": "Setup basic infastructure",
+            "status": "Open",
+            "userId": "f4d5e9f7-2ace-4055-8190-4c9b31806513",
+            "groupId": "f8e9775c-1ef1-4817-84bc-78761d8a77a4",
+            "sprintId": "61476896-2083-41a3-9645-35c51ff3d03d"
+        },
+        {
+            "taskId": 2,
+            "title": "Complete Task Board Application - Redesign",
+            "description": "Redesign Task Layout and Header",
+            "status": "Closed",
+            "userId": "f4d5e9f7-2ace-4055-8190-4c9b31806513",
+            "groupId": "f8e9775c-1ef1-4817-84bc-78761d8a77a4",
+            "sprintId": "61476896-2083-41a3-9645-35c51ff3d03d"
+        },
+        {
+            "taskId": 3,
+            "title": "Complete Task Board Application - HTTP Addition",
+            "description": "Update Service to correctly use HTTP requests instead of hard coded",
+            "status": "In Progress",
+            "userId": "f4d5e9f7-2ace-4055-8190-4c9b31806513",
+            "groupId": "f8e9775c-1ef1-4817-84bc-78761d8a77a4",
+            "sprintId": "61476896-2083-41a3-9645-35c51ff3d03d"
+        },
+        {
+            "taskId": 4,
+            "title": "Complete Task Board Application - Create more tasks",
+            "description": "Update Repo with more Tasks to do and what broadly defines a task",
+            "status": "In Progress",
+            "userId": null,
+            "groupId": null,
+            "sprintId": null
+        }
+    ]
+}

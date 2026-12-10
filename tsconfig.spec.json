@@ -3,8 +3,9 @@
   "extends": "./tsconfig.json",
   "compilerOptions": {
     "outDir": "./out-tsc/spec",
+    "rootDir": "./src",
     "types": ["jasmine"]
   },
-  "files": ["src/test.ts", "src/polyfills.ts"],
+  "files": [],
   "include": ["src/**/*.spec.ts", "src/**/*.d.ts"]
 }
