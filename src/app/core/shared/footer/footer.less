@@ -5,9 +5,14 @@
     align-items: center;
     gap: 8px 16px;
     padding: 16px;
-    margin: 0px 10px 10px 40px;
+    color: var(--secondary-color);
+    text-shadow: 2px 2px 4px var(--accent-color);
     box-shadow: 0px 5px 25px var(--header-shadow-color);
     background-color: var(--header-background-color);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
 }
 
 p {
@@ -21,7 +26,6 @@ p {
 
     p {
         margin: 0;
-        color: #000;
     }
 }
 
@@ -47,8 +51,8 @@ p {
 
     a {
         display: block;
-        color: var(--secondary-color);
         padding: 10px;
+        color: var(--secondary-color);
 
         &:hover {
             color: red;
