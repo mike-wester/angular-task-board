@@ -1,50 +1,49 @@
-
 {
-    "tasks": [
-        {
-            "taskId": "MPW-00001",
-            "title": "Complete Task Board Application - Initilization",
-            "description": "Complete the total efforts to fully refine and implement the new Angular Task Board based off of the v22 Homes tutorial",
-            "status": 1,
-            "userId": "f4d5e9f7-2ace-4055-8190-4c9b31806513",
-            "groupId": "f8e9775c-1ef1-4817-84bc-78761d8a77a4",
-            "sprintId": "61476896-2083-41a3-9645-35c51ff3d03d"
-        },
-        {
-            "taskId": "MPW-00002",
-            "title": "Complete Task Board Application - Infastructure",
-            "description": "Setup basic infastructure",
-            "status": 0,
-            "userId": "f4d5e9f7-2ace-4055-8190-4c9b31806513",
-            "groupId": "f8e9775c-1ef1-4817-84bc-78761d8a77a4",
-            "sprintId": "61476896-2083-41a3-9645-35c51ff3d03d"
-        },
-        {
-            "taskId": "MPW-00003",
-            "title": "Complete Task Board Application - Redesign",
-            "description": "Redesign Task Layout and Header",
-            "status": 4,
-            "userId": "f4d5e9f7-2ace-4055-8190-4c9b31806513",
-            "groupId": "f8e9775c-1ef1-4817-84bc-78761d8a77a4",
-            "sprintId": "61476896-2083-41a3-9645-35c51ff3d03d"
-        },
-        {
-            "taskId": "MPW-00004",
-            "title": "Complete Task Board Application - HTTP Addition",
-            "description": "Update Service to correctly use HTTP requests instead of hard coded",
-            "status": 1,
-            "userId": "f4d5e9f7-2ace-4055-8190-4c9b31806513",
-            "groupId": "f8e9775c-1ef1-4817-84bc-78761d8a77a4",
-            "sprintId": "61476896-2083-41a3-9645-35c51ff3d03d"
-        },
-        {
-            "taskId": "MPW-00005",
-            "title": "Complete Task Board Application - Create more tasks",
-            "description": "Update Repo with more Tasks to do and what broadly defines a task",
-            "status": 0,
-            "userId": null,
-            "groupId": null,
-            "sprintId": null
-        }
-    ]
+               "api/v1/tasks":[
+                  {
+                     "taskId":"MPW-00001",
+                     "title":"Complete Task Board Application - Initilization",
+                     "description":"Complete the total efforts to fully refine and implement the new Angular Task Board based off of the v22 Homes tutorial",
+                     "status":1,
+                     "userId":"f4d5e9f7-2ace-4055-8190-4c9b31806513",
+                     "groupId":"f8e9775c-1ef1-4817-84bc-78761d8a77a4",
+                     "sprintId":"61476896-2083-41a3-9645-35c51ff3d03d"
+                  },
+                  {
+                     "taskId":"MPW-00002",
+                     "title":"Complete Task Board Application - Infastructure",
+                     "description":"Setup basic infastructure",
+                     "status":0,
+                     "userId":"f4d5e9f7-2ace-4055-8190-4c9b31806513",
+                     "groupId":"f8e9775c-1ef1-4817-84bc-78761d8a77a4",
+                     "sprintId":"61476896-2083-41a3-9645-35c51ff3d03d"
+                  },
+                  {
+                     "taskId":"MPW-00003",
+                     "title":"Complete Task Board Application - Redesign",
+                     "description":"Redesign Task Layout and Header",
+                     "status":4,
+                     "userId":"f4d5e9f7-2ace-4055-8190-4c9b31806513",
+                     "groupId":"f8e9775c-1ef1-4817-84bc-78761d8a77a4",
+                     "sprintId":"61476896-2083-41a3-9645-35c51ff3d03d"
+                  },
+                  {
+                     "taskId":"MPW-00004",
+                     "title":"Complete Task Board Application - HTTP Addition",
+                     "description":"Update Service to correctly use HTTP requests instead of hard coded",
+                     "status":1,
+                     "userId":"f4d5e9f7-2ace-4055-8190-4c9b31806513",
+                     "groupId":"f8e9775c-1ef1-4817-84bc-78761d8a77a4",
+                     "sprintId":"61476896-2083-41a3-9645-35c51ff3d03d"
+                  },
+                  {
+                     "taskId":"MPW-00005",
+                     "title":"Complete Task Board Application - Create more tasks",
+                     "description":"Update Repo with more Tasks to do and what broadly defines a task",
+                     "status":0,
+                     "userId":null,
+                     "groupId":null,
+                     "sprintId":null
+                  }
+               ]
 }
