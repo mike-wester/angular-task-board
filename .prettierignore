@@ -1,0 +1,7 @@
+.agents/
+.angular/
+.firebase/
+.github/
+.vscode/
+dist/
+node_modules/
