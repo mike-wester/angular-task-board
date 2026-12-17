@@ -14,6 +14,7 @@ module.exports = defineConfig([
       angular.configs.tsRecommended,
     ],
     processor: angular.processInlineTemplates,
+    ignores: ["node_modules/**"],
     rules: {
       "@angular-eslint/directive-selector": [
         "error",
