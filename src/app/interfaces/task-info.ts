@@ -7,5 +7,5 @@ export interface TaskInfo {
     userId?: string;
     groupId?: string;
     sprintId?: string;
-    creationDate: Date;
+    //creationDate: Date;
 }

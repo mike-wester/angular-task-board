@@ -1,13 +1,19 @@
 import { Service } from '@angular/core';
 
 import { TaskInfo } from '../../interfaces/interface-types';
+import { environment } from '../../../environments/environment';
 
 @Service()
 export class TaskService {
-    public url: string = 'http://localhost:3000/tasks';
+    public url: string = 'http://localhost:3000/';
 
     public async getAllTasks(): Promise<TaskInfo[]> {
-        const data = await fetch(this.url);
+        let data = await fetch(this.url + '/tasks');
+        
+        if(environment.production) {
+            this.url = environment.apiUrl;
+        }
+
         return (await data.json()) ?? [];
     }
 

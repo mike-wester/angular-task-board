@@ -1,1 +1,5 @@
-export const environment = {};
+export const environment = {
+  production: true,
+  apiUrl: 'https://yourdomain.com/api/v1',
+  useMockData: false
+};
